@@ -19,7 +19,7 @@ Welcome to the UX-Design-Eucli-Geo wiki!
 
 * Hero Section:
 
-* * Visual: a soft background image with overlapping triangles or diagrams
+     * Visual: a soft background image with overlapping triangles or diagrams
 
 * * CTA Buttons:
 

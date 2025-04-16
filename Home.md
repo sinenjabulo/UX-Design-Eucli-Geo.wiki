@@ -21,15 +21,14 @@ Welcome to the UX-Design-Eucli-Geo wiki!
 
      * Visual: a soft background image with overlapping triangles or diagrams
 
-* * CTA Buttons:
+     * CTA Buttons:
 
-* * * “Start Learning”
+         * “Start Learning”
 
-* * * “Why Geometry Matters”
+         * “Why Geometry Matters”
 
 * Quick Tiles or Cards:
-
-* Basics | Real-world Use | Puzzles | Diagrams | Downloads (GeoGebra files)
+     * Basics | Real-world Use | Puzzles | Diagrams | Downloads (GeoGebra files)
 
 ## 📘 2. Learn Geometry (Theory Page)
 **Purpose:** Concepts explained step-by-step with text + diagrams
@@ -38,23 +37,23 @@ Welcome to the UX-Design-Eucli-Geo wiki!
 
 * Side Navigation (Sticky): Topics like:
 
-* * Angles in a Triangle
+    * Angles in a Triangle
 
-* * Congruency
+    * Congruency
 
-* * Similarity
+    * Similarity
 
-* * Theorems (Midpoint, Proportionality, etc.)
+    * Theorems (Midpoint, Proportionality, etc.)
 
 * Content Area:
 
-* * Title + Explanation
+    * Title + Explanation
 
-* * Static Diagram (PNG/SVG) or embedded GeoGebra
+    * Static Diagram (PNG/SVG) or embedded GeoGebra
 
-* * "Try It Yourself" puzzle or mini-quiz
+    * "Try It Yourself" puzzle or mini-quiz
 
-* * Real-world connection (e.g., “How this applies in Architecture”)
+    * Real-world connection (e.g., “How this applies in Architecture”)
 
 ## 🧠 3. Pattern Recognition Page
 **Purpose**: Interactive puzzles to help learners identify patterns or relationships
@@ -93,13 +92,13 @@ Welcome to the UX-Design-Eucli-Geo wiki!
 
 * Cards or sections:
 
-* * Engineering
+    * Engineering
+    
+    * Sports (cricket field layout)
 
-* * Sports (cricket field layout)
+    * Art & Design (Umbhaco patterns 👗 😉)
 
-* * Art & Design (Umbhaco patterns 👗 😉)
-
-* * Architecture
+    * Architecture
 
 * Each with a picture + 1 paragraph + "Explore More" link
 
@@ -149,17 +148,17 @@ In your Figma file, create pages for:
 ## 1. Sticky Sidebar Navigation (or Top Tabs)
 *  Topics:
 
-* * Introduction
+    * Introduction
 
-* * Points, Lines, and Planes
+    * Points, Lines, and Planes
 
-* * Angles and Triangles
+    * Angles and Triangles
 
-* * Congruency
+    * Congruency
 
-* * Similarity
+    * Similarity
 
-* * Theorems & Proofs
+    * Theorems & Proofs
 
 (Each section scrolls smoothly or switches views)
 
@@ -182,7 +181,7 @@ E.g., “What is a Line Segment?”
 # 🧩 Mini-Interaction
 * Button: “Try It Yourself”
 
-* * Could highlight a side, label angles, or ask a basic question
+    * Could highlight a side, label angles, or ask a basic question
 
 * Option to toggle hints
 

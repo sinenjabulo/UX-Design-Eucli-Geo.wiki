@@ -32,9 +32,9 @@ Welcome to the UX-Design-Eucli-Geo wiki!
 * Basics | Real-world Use | Puzzles | Diagrams | Downloads (GeoGebra files)
 
 ## 📘 2. Learn Geometry (Theory Page)
-**Purpose**: Concepts explained step-by-step with text + diagrams
+**Purpose:** Concepts explained step-by-step with text + diagrams
 
-**Layout**:
+**Layout:**
 
 * Side Navigation (Sticky): Topics like:
 
